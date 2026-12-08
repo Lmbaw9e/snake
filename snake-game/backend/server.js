@@ -13,6 +13,7 @@
 //   GET  /            dashboard page
 //   GET  /players     same data as JSON
 
+require('./multiplayer');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
