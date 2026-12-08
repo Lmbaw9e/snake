@@ -143,7 +143,7 @@ public class MultiplayerActivity extends Activity {
                 int you = s.getInt("you");
                 JSONArray snakes = s.getJSONArray("snakes");
                 float rowY = 60;
-                p.setTextSize(34);
+                p.setTextSize(30);
                 for (int i = 0; i < snakes.length(); i++) {
                     JSONObject sn = snakes.getJSONObject(i);
                     int col = Color.parseColor(sn.getString("color"));
@@ -157,7 +157,7 @@ public class MultiplayerActivity extends Activity {
                     }
                     // scoreboard: two columns
                     p.setTextAlign(Paint.Align.LEFT);
-                    String label = (sn.getInt("id") == you ? "> " : "") + sn.getString("name") + ": " + sn.getInt("score");
+                    String label = (sn.getInt("id") == you ? "> " : "") + sn.getString("name") + ": " + sn.getInt("score") + "  (wins " + sn.optInt("wins") + ")";
                     c.drawText(label, 20 + (i % 2) * (getWidth() / 2f), rowY + (i / 2) * 44, p);
                     p.setTextAlign(Paint.Align.CENTER);
                 }
