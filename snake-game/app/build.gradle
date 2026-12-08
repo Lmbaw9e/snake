@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.snakegame'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.snakegame"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        // Address of the score server (backend/server.js).
+        // 10.0.2.2 = the host computer when running in the Android emulator.
+        // For a real phone use your computer's LAN IP, e.g. "http://192.168.1.20:3000"
+        buildConfigField "String", "BACKEND_URL", "\"https://brethren-zipfile-removing.ngrok-free.dev\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Signed with the debug key so the release APK installs without extra setup.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
