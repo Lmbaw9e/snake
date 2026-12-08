@@ -1,0 +1,29 @@
+{
+  "ae81ed7e-b848-4daf-91e1-121a19d212f8": {
+    "id": "ae81ed7e-b848-4daf-91e1-121a19d212f8",
+    "name": "TECNO KJ7",
+    "ip": "41.143.80.124",
+    "bestScore": 18,
+    "totalSeconds": 103.96000000000001,
+    "firstSeen": 1796734930901,
+    "lastSeen": 1796735853409
+  },
+  "f0b11aa8-22c3-4bba-90d0-95b4722ae07a": {
+    "id": "f0b11aa8-22c3-4bba-90d0-95b4722ae07a",
+    "name": "Xiaomi M2004J19C",
+    "ip": "41.143.80.124",
+    "bestScore": 18,
+    "totalSeconds": 224.798,
+    "firstSeen": 1796735047999,
+    "lastSeen": 1796735385313
+  },
+  "672486c3-0029-4c5c-9eff-01b373c9ee73": {
+    "id": "672486c3-0029-4c5c-9eff-01b373c9ee73",
+    "name": "Xiaomi 23021RAAEG",
+    "ip": "196.121.25.8",
+    "bestScore": 20,
+    "totalSeconds": 119.523,
+    "firstSeen": 1796735290580,
+    "lastSeen": 1796735459903
+  }
+}
